@@ -1,5 +1,3 @@
-# Telega Introduction
-
 ## Why do you need functional DTOs
 
 ### The Billion Dollar Mistake
