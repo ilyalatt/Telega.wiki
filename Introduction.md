@@ -2,7 +2,7 @@
 
 ### The Billion Dollar Mistake
 
-Suppose you have a type `UserFull` wich has the following properties:
+Suppose you have a type `UserFull` which has the following properties:
 
 ```C#
 bool Blocked;
